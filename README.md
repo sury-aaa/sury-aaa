@@ -1,23 +1,19 @@
-<!-- Profile README for sury-aaa -->
+<p align="center">
+  <img src="assets/header-peaks.svg" width="100%" alt="Surya - BTech Computer Science. Computer vision, databases, operating systems.">
+</p>
 
-<img src="assets/header-peaks.svg" alt="Surya - BTech Computer Science. Computer vision, databases, operating systems." width="100%" />
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Tech Stack">
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="assets/projects.svg" width="100%" alt="Pinned Projects">
+</p>
 
-<img src="assets/stack.svg" alt="Tech Stack" width="100%" />
-
-<br/><br/>
-
-<img src="assets/projects.svg" alt="Pinned Projects" width="100%" />
-
-<br/>
-
-<div align="center">
-<a href="https://github.com/sury-aaa/ambulance-signal"><img src="assets/repo-ambulance.svg" alt="ambulance-signal" width="49%" /></a>
-<a href="https://github.com/sury-aaa/e-governance-blockchain-voting"><img src="assets/repo-voting.svg" alt="e-governance-blockchain-voting" width="49%" /></a>
-</div>
-
-<br/>
+<p align="center">
+  <a href="https://github.com/sury-aaa/ambulance-signal"><img src="assets/repo-ambulance.svg" alt="ambulance-signal"></a>
+  <a href="https://github.com/sury-aaa/e-governance-blockchain-voting"><img src="assets/repo-voting.svg" alt="e-governance-blockchain-voting"></a>
+</p>
 
 **ambulance-signal**
 
@@ -25,37 +21,28 @@
 - Signal controller built as a state machine, with minimum-yellow and all-red safety gaps
 - Pygame demo that simulates priority switching across 3 lanes
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="ambulance-signal demo">
+</p>
 
-<!-- Update the path if demo.gif lives in a subfolder -->
-<img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="ambulance-signal demo" width="70%" />
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="Contribution Activity">
+</p>
 
-</div>
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="Contribution graph">
+</p>
 
-<br/>
+<p align="center">
+  <img src="assets/github-stats.svg" width="49%" alt="GitHub stats">
+  <img src="assets/top-langs.svg" width="49%" alt="Top languages">
+</p>
 
-<img src="assets/stats.svg" alt="Contribution Activity" width="100%" />
+<p align="center">
+  <img src="assets/connect.svg" width="100%" alt="Connect">
+</p>
 
-<br/>
-
-<div align="center">
-
-<img alt="Contribution graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sury-aaa&bg_color=0d1117&color=8b949e&line=3fb950&point=ffffff&area=true&area_color=3fb950&hide_border=true&hide_title=true" />
-
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sury-aaa&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=12" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sury-aaa&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&border_radius=12" />
-
-</div>
-
-<br/>
-
-<img src="assets/connect.svg" alt="Connect" width="100%" />
-
-<div align="center">
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=0d1117)](https://www.linkedin.com/in/surya-saravanan-656219374/)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950&labelColor=0d1117)](mailto:suryasaravanan337@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/surya-saravanan-656219374/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=0d1117" alt="LinkedIn"></a>
+  <a href="mailto:suryasaravanan337@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950&labelColor=0d1117" alt="Email"></a>
+</p>
