@@ -23,7 +23,6 @@ Architecture, Computer Vision and Database Integration.
 
 <p align="center">
   <a href="https://github.com/sury-aaa/ambulance-signal"><img src="assets/repo-ambulance.svg" alt="ambulance-signal"></a>
-  <a href="https://github.com/sury-aaa/e-governance-blockchain-voting"><img src="assets/repo-voting.svg" alt="e-governance-blockchain-voting"></a>
 </p>
 
 ### Ambulance Signal Priority System
@@ -45,15 +44,6 @@ designed to prioritize emergency vehicles.
 <p align="center">
   <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="Ambulance Signal Demo">
 </p>
-
----
-
-### E-Governance Blockchain Voting
-
-A project exploring the application of blockchain
-technology to electronic voting systems.
-
-[View Repository](https://github.com/sury-aaa/e-governance-blockchain-voting)
 
 ---
 
