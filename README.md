@@ -1,13 +1,24 @@
 <p align="center">
-  <img src="assets/header-peaks.svg" width="100%" alt="Surya - BTech Computer Science. Computer vision, databases, operating systems.">
+  <img src="assets/header-peaks.svg" width="100%" alt="Surya - BTech Computer Science">
 </p>
+
+## About Me
+
+Computer Science undergraduate at VIT Chennai, interested in
+software engineering, computer vision and application development.
+
+I enjoy building practical software solutions and exploring
+how different technologies can solve real-world problems.
+
+**Current Focus:** Desktop Application Development, Software
+Architecture, Computer Vision and Database Integration.
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Tech Stack">
 </p>
 
 <p align="center">
-  <img src="assets/projects.svg" width="100%" alt="Pinned Projects">
+  <img src="assets/projects.svg" width="100%" alt="Featured Projects">
 </p>
 
 <p align="center">
@@ -15,15 +26,62 @@
   <a href="https://github.com/sury-aaa/e-governance-blockchain-voting"><img src="assets/repo-voting.svg" alt="e-governance-blockchain-voting"></a>
 </p>
 
-**ambulance-signal**
+### Ambulance Signal Priority System
 
-- YOLOv8 detector trained on a Roboflow dataset, with negative frames added to cut false positives (Ambulance mAP50 **0.888**)
-- Signal controller built as a state machine, with minimum-yellow and all-red safety gaps
-- Pygame demo that simulates priority switching across 3 lanes
+A computer vision-based traffic management prototype
+designed to prioritize emergency vehicles.
+
+- YOLOv8 detector trained on a Roboflow dataset
+- Negative training frames added to reduce false positives
+- Ambulance mAP50: **88.8%**
+- State machine-based signal controller
+- Minimum-yellow and all-red safety intervals
+- Interactive Pygame simulation across three lanes
+
+**Technologies:** Python, YOLOv8, Pygame
+
+[View Repository](https://github.com/sury-aaa/ambulance-signal)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="ambulance-signal demo">
+  <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="Ambulance Signal Demo">
 </p>
+
+---
+
+### E-Governance Blockchain Voting
+
+A project exploring the application of blockchain
+technology to electronic voting systems.
+
+[View Repository](https://github.com/sury-aaa/e-governance-blockchain-voting)
+
+---
+
+### VAR Offside
+
+An ongoing university course project developed over
+a structured three-month academic timeline.
+
+**Development Status:** In Progress
+
+| Milestone | Status |
+|---|---|
+| Month 1 | Completed |
+| Month 2 | Upcoming |
+| Month 3 | Upcoming |
+
+Development follows the academic milestones established
+for the course.
+
+---
+
+## Currently Exploring
+
+- Desktop GUI Application Development
+- Software Architecture and Design
+- Database Integration
+- Software Testing and Debugging
+- AI-Assisted Software Development
 
 <p align="center">
   <img src="assets/stats.svg" width="100%" alt="Contribution Activity">
