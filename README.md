@@ -21,47 +21,53 @@ Architecture, Computer Vision and Database Integration.
   <img src="assets/projects.svg" width="100%" alt="Featured Projects">
 </p>
 
-<p align="center">
-  <a href="https://github.com/sury-aaa/ambulance-signal"><img src="assets/repo-ambulance.svg" alt="ambulance-signal"></a>
-</p>
+### 🚀 DueMate — Teams Assignments on Android
 
-### Ambulance Signal Priority System
+A Windows-to-Android assignment tracker with a home-screen countdown widget, offline deadline viewing, reminders, and encrypted phone transfers.
 
-A computer vision-based traffic management prototype
-designed to prioritize emergency vehicles.
+- Collects Microsoft Teams for Education assignments using Playwright on Windows
+- Validates snapshots and preserves previous data on failed refreshes
+- Transfers assignment snapshots to Android over USB or an optional trusted private network
+- Displays upcoming and overdue deadlines in an Android widget
 
-- YOLOv8 detector trained on a Roboflow dataset
-- Negative training frames added to reduce false positives
-- Ambulance mAP50: **88.8%**
-- State machine-based signal controller
-- Minimum-yellow and all-red safety intervals
-- Interactive Pygame simulation across three lanes
+**Technologies:** Python, Playwright, Android
+
+[View Repository](https://github.com/sury-aaa/DueMate) · [Beta Release](https://github.com/sury-aaa/DueMate/releases/tag/v1.3.0-beta.1)
+
+> New Teams assignments still require a Windows refresh and transfer; offline access on Android does not mean cloud-based collection.
+
+---
+
+### 🚑 Ambulance Signal Priority System
+
+A computer-vision prototype that detects ambulances and simulates traffic-signal priority.
+
+- Fine-tuned YOLOv8 ambulance detector; reported validation mAP50: **0.888**
+- State-machine signal controller with minimum-yellow and all-red clearance
+- Interactive Pygame demonstration and automated controller tests
 
 **Technologies:** Python, YOLOv8, Pygame
 
 [View Repository](https://github.com/sury-aaa/ambulance-signal)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="Ambulance Signal Demo">
+  <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="Ambulance Signal simulation demo">
 </p>
 
 ---
 
-### VAR Offside
+### ⚽ VAR Offside — Perspective-Aware Decision Support
 
-An ongoing university course project developed over
-a structured three-month academic timeline.
+An experimental offside-analysis pipeline that combines player pose estimation, pitch calibration, and geometric uncertainty.
 
-**Development Status:** In Progress
+- Projects legal body parts onto pitch coordinates using camera geometry
+- Evaluates the second-last defender and ball when determining the offside line
+- Returns **too close to call** when measurement uncertainty is too high
+- Includes synthetic-scene evaluation; real broadcast validation is still in progress
 
-| Milestone | Status |
-|---|---|
-| Month 1 | Completed |
-| Month 2 | Upcoming |
-| Month 3 | Upcoming |
+**Technologies:** Python, Computer Vision, Geometry
 
-Development follows the academic milestones established
-for the course.
+[View Repository](https://github.com/sury-aaa/var-offside)
 
 ---
 
