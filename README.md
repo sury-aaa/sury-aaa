@@ -4,14 +4,9 @@
 
 ## About Me
 
-Computer Science undergraduate at VIT Chennai, interested in
-software engineering, computer vision and application development.
+Computer Science undergraduate at **VIT Chennai**, building practical software at the intersection of application development, automation, and computer vision.
 
-I enjoy building practical software solutions and exploring
-how different technologies can solve real-world problems.
-
-**Current Focus:** Desktop Application Development, Software
-Architecture, Computer Vision and Database Integration.
+**Currently focused on:** Android development, Python automation, software engineering, and computer vision.
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Tech Stack">
@@ -21,63 +16,56 @@ Architecture, Computer Vision and Database Integration.
   <img src="assets/projects.svg" width="100%" alt="Featured Projects">
 </p>
 
-### 🚀 DueMate — Teams Assignments on Android
+### DueMate · Android Assignment Tracker
 
-A Windows-to-Android assignment tracker with a home-screen countdown widget, offline deadline viewing, reminders, and encrypted phone transfers.
-
-- Collects Microsoft Teams for Education assignments using Playwright on Windows
-- Validates snapshots and preserves previous data on failed refreshes
-- Transfers assignment snapshots to Android over USB or an optional trusted private network
-- Displays upcoming and overdue deadlines in an Android widget
-
-**Technologies:** Python, Playwright, Android
-
-[View Repository](https://github.com/sury-aaa/DueMate) · [Beta Release](https://github.com/sury-aaa/DueMate/releases/tag/v1.3.0-beta.1)
-
-> New Teams assignments still require a Windows refresh and transfer; offline access on Android does not mean cloud-based collection.
-
----
-
-### 🚑 Ambulance Signal Priority System
-
-A computer-vision prototype that detects ambulances and simulates traffic-signal priority.
-
-- Fine-tuned YOLOv8 ambulance detector; reported validation mAP50: **0.888**
-- State-machine signal controller with minimum-yellow and all-red clearance
-- Interactive Pygame demonstration and automated controller tests
-
-**Technologies:** Python, YOLOv8, Pygame
-
-[View Repository](https://github.com/sury-aaa/ambulance-signal)
+A Windows-to-Android companion for Microsoft Teams for Education. Capture assignments on Windows, transfer encrypted updates, and view deadlines, reminders, and a home-screen countdown widget on Android.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" alt="Ambulance Signal simulation demo">
+  <a href="https://github.com/sury-aaa/DueMate">
+    <img src="https://raw.githubusercontent.com/sury-aaa/DueMate/main/docs/preview.svg" width="100%" alt="DueMate Android dashboard and home-screen deadline widget design preview">
+  </a>
 </p>
 
----
+<p align="center"><sub>Illustrative widget and app preview using fictional coursework. See the repository for the current implementation.</sub></p>
 
-### ⚽ VAR Offside — Perspective-Aware Decision Support
+**Stack:** Python · Playwright · Android · Encrypted local transfer
 
-An experimental offside-analysis pipeline that combines player pose estimation, pitch calibration, and geometric uncertainty.
-
-- Projects legal body parts onto pitch coordinates using camera geometry
-- Evaluates the second-last defender and ball when determining the offside line
-- Returns **too close to call** when measurement uncertainty is too high
-- Includes synthetic-scene evaluation; real broadcast validation is still in progress
-
-**Technologies:** Python, Computer Vision, Geometry
-
-[View Repository](https://github.com/sury-aaa/var-offside)
+[Source code](https://github.com/sury-aaa/DueMate) · [Android beta](https://github.com/sury-aaa/DueMate/releases/tag/v1.3.0-beta.1)
 
 ---
 
-## Currently Exploring
+### Ambulance Signal Priority System
 
-- Desktop GUI Application Development
-- Software Architecture and Design
-- Database Integration
-- Software Testing and Debugging
-- AI-Assisted Software Development
+Computer-vision traffic-priority prototype combining a YOLOv8 ambulance detector with a safety-aware signal controller and Pygame simulation.
+
+**Highlights:** Reported ambulance mAP50 of 0.888 · Signal-state safety intervals · Automated tests
+
+**Stack:** Python · YOLOv8 · Pygame
+
+<p align="center">
+  <a href="https://github.com/sury-aaa/ambulance-signal">
+    <img src="https://raw.githubusercontent.com/sury-aaa/ambulance-signal/main/demo.gif" width="75%" alt="Ambulance signal priority simulation">
+  </a>
+</p>
+
+[Source code](https://github.com/sury-aaa/ambulance-signal)
+
+---
+
+### VAR Offside · Computer Vision and Geometry
+
+Experimental offside-decision pipeline using pose estimation, pitch calibration, and uncertainty-aware measurements. Includes synthetic-scene evaluation; real-footage validation remains in progress.
+
+**Stack:** Python · Computer Vision · Projective Geometry
+
+[Source code](https://github.com/sury-aaa/var-offside)
+
+---
+
+## Current Interests
+
+Android development · Software architecture · Computer vision · Testing and reliability
+
 
 <p align="center">
   <img src="assets/stats.svg" width="100%" alt="Contribution Activity">
