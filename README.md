@@ -36,9 +36,9 @@ A Windows-to-Android companion for Microsoft Teams for Education. Capture assign
 
 ### Ambulance Signal Priority System
 
-Computer-vision traffic-priority prototype combining a YOLOv8 ambulance detector with a safety-aware signal controller and Pygame simulation.
+An emergency-vehicle priority prototype that detects ambulances in traffic footage and requests a safer signal transition for their lane. Combines a fine-tuned YOLOv8 detector, consecutive-frame confirmation, and a state-machine controller with yellow and all-red clearance during priority changes.
 
-**Highlights:** Reported ambulance mAP50 of 0.888 · Signal-state safety intervals · Automated tests
+**Highlights:** Ambulance detection mAP50 0.888 on a small validation split · 17 controller tests · Interactive Pygame simulation. Research prototype—not deployed or safety-certified.
 
 **Stack:** Python · YOLOv8 · Pygame
 
@@ -54,7 +54,9 @@ Computer-vision traffic-priority prototype combining a YOLOv8 ambulance detector
 
 ### VAR Offside · Computer Vision and Geometry
 
-Experimental offside-decision pipeline using pose estimation, pitch calibration, and uncertainty-aware measurements. Includes synthetic-scene evaluation; real-footage validation remains in progress.
+A single-frame football offside analysis prototype that combines player pose estimation, camera-to-pitch calibration, and Law 11 body-part rules. Projects eligible body parts onto the pitch, compares their positions with the offside line, and returns **“too close to call”** when measurement uncertainty prevents a confident decision.
+
+**Highlights:** 3D-aware geometry · Uncertainty-aware decisions · Quantitative evaluation on synthetic scenes. Real-match accuracy has not yet been established.
 
 **Stack:** Python · Computer Vision · Projective Geometry
 
