@@ -58,6 +58,14 @@ Experimental offside-decision pipeline using pose estimation, pitch calibration,
 
 **Stack:** Python · Computer Vision · Projective Geometry
 
+<p align="center">
+  <a href="https://github.com/sury-aaa/var-offside">
+    <img src="https://raw.githubusercontent.com/sury-aaa/var-offside/main/examples/synthetic_demo.jpg" width="78%" alt="VAR Offside synthetic analysis showing an offside line and player geometry">
+  </a>
+</p>
+
+<p align="center"><sub>Synthetic offside-analysis demonstration; real broadcast validation is in progress.</sub></p>
+
 [Source code](https://github.com/sury-aaa/var-offside)
 
 ---
